@@ -1,12 +1,12 @@
 # 📦 Apps Hub (selfup.net)
 
-**登録不要・インストール不要・サーバー通信ゼロ。**  
+**登録不要・インストール不要・記録データの外部送信なし。**  
 学習・教育、日常・メンタル・健康、実用ツール、ブラウザゲームまで、**全48種類**の軽量Webツールを収録した個人開発モノレポジトリ（ソースコードアーカイブ）です。
 
-すべてのアプリは単一HTML（Single-File）構成・完全クライアントサイド（`localStorage` / Web Audio API / Canvas API 等）で動作し、入力データが外部サーバーへ送信・保存されることは一切ありません。
+すべてのアプリは単一HTML（Single-File）構成・ローカル保存中心（`localStorage` / Web Audio API / Canvas API 等）で設計されており、ユーザーが入力した記録データが運営者のサーバーへ送信・収集されることは一切ありません。（※気象情報等の取得APIやUIライブラリ読込を除く）
 
 > **🌐 Live Portal（今すぐ使える本番サイト）:**  
-> 全45アプリの一覧・検索・お気に入りピン留めができる本番ポータルはこちら 👉 **[https://selfup.net/](https://selfup.net/)**
+> 全48アプリの一覧・検索・お気に入りピン留めができる本番ポータルはこちら 👉 **[https://selfup.net/](https://selfup.net/)**
 
 ---
 
@@ -26,7 +26,7 @@ apps-hub/
 
 ---
 
-## 📱 収録アプリ一覧 (47 Apps)
+## 📱 収録アプリ一覧 (48 Apps)
 
 ### 1. 学習・教育・スキル (17 Apps)
 
@@ -105,6 +105,7 @@ apps-hub/
 - **企画・仕様設計・ディレクション:** selfupnet
 - **コード実装・AIアシスタント:** Gemini
 - **主な構成技術:** HTML5 / Tailwind CSS / Vanilla JavaScript / Canvas API / Web Audio API / Web Speech API / `localStorage`
+- **プライバシー設計:** 記録データの外部送信なし（運営サーバーへの送信・収集は一切なし。※気象情報等の取得APIやUIライブラリ読込を除く）
 - **主な動作確認環境:** Windows / Android版 Chrome（※Safari等の他環境では一部表示や挙動が異なる場合があります）
 
 ---
